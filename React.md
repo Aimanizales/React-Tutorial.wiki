@@ -1,5 +1,7 @@
 ## To-read of ReactJS
 
+- [ ] How React Works?: [https://youtu.be/mLMfx8BEt8g](https://youtu.be/mLMfx8BEt8g)
+
 ### Main Concepts
 
 - [x] 1. [Hello World](https://reactjs.org/docs/hello-world.html)
@@ -52,3 +54,12 @@
 - [ ] Test Renderer
 - [ ] JS Environment Requirements
 - [ ] Glossary
+
+##
+- [ ] AJAX and APIs
+- [ ] Babel, JSX, and Build Steps
+- [ ] Passing Functions to Components
+- [ ] Component State
+- [ ] Styling and CSS
+- [ ] File Structure
+- [ ] Virtual DOM and Internals (https://stackoverflow.com/questions/21965738/what-is-virtual-dom)
