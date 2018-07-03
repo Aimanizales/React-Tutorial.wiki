@@ -1,29 +1,28 @@
-Welcome to the React-Tutorial wiki!
+# React Documentation
+Welcome to my React-Tutorial wiki!
 
+## Main Concepts
 
-React Documentation
-Main Concepts
+- [x] 1. Hello World
+- [x] 2. Introducing JSX
+- [x] 3. Rendering Elements
+- [x] 4. Components and Props
+- [x] 5. State and Lifecycle
+- [x] 6. Handling Events
+- [x] 7. Conditional Rendering
+- [x] 8. Lists and Keys
+- [x] 9. Forms
+- [x] 10. Lifting State Up
+- [ ] 11. Composition vs Inheritance
+- [ ] 12. Thinking In React
 
-[x] 1. Hello World
-    2. Introducing JSX
-    3. Rendering Elements
-    4. Components and Props
-    5. State and Lifecycle
-    6. Handling Events
-    7. Conditional Rendering
-    8. Lists and Keys
-    9. Forms
-    10. Lifting State Up
-    11. Composition vs Inheritance
-    12. Thinking In React
+## Advanced Guides
 
-Advanced Guides
-
-    Accessibility
-    Code-Splitting
-    Context
-    Error Boundaries
-    Forwarding Refs
+- [ ] Accessibility
+- [ ] Code-Splitting
+- [ ] Context
+- [ ] Error Boundaries
+- [ ] Forwarding Refs
     Fragments
     Higher-Order Components
     Integrating with Other Libraries
@@ -41,7 +40,7 @@ Advanced Guides
     Uncontrolled Components
     Web Components
 
-API Reference
+## API Reference
 
     React
     — React.Component
