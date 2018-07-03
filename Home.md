@@ -2,7 +2,7 @@
 
 Things I need to understand better to improve React skills:
 
-- [ ] Asynchronous JS https://youtu.be/SrNQS8J67zc
+- [ ] Asynchronous JS [Asynchrony: Under the Hood - Shelley Vohr - JSConf EU 2018](https://youtu.be/SrNQS8J67zc)
 - [ ] `this` scope and arrow functions
 - [ ] MVC
 - [ ] DOM
