@@ -3,7 +3,7 @@ Welcome to my React-Tutorial wiki!
 
 ## Main Concepts
 
-- [x] 1. Hello World
+- [x] 1. [Hello World](https://reactjs.org/docs/hello-world.html)
 - [x] 2. Introducing JSX
 - [x] 3. Rendering Elements
 - [x] 4. Components and Props
@@ -23,33 +23,33 @@ Welcome to my React-Tutorial wiki!
 - [ ] Context
 - [ ] Error Boundaries
 - [ ] Forwarding Refs
-    Fragments
-    Higher-Order Components
-    Integrating with Other Libraries
-    JSX In Depth
-    Optimizing Performance
-    Portals
-    React Without ES6
-    React Without JSX
-    Reconciliation
-    Refs and the DOM
-    Render Props
-    Static Type Checking
-    Strict Mode
-    Typechecking With PropTypes
-    Uncontrolled Components
-    Web Components
+- [ ] Fragments
+- [ ] Higher-Order Components
+- [ ] Integrating with Other Libraries
+- [ ] JSX In Depth
+- [ ] Optimizing Performance
+- [ ] Portals
+- [ ] React Without ES6
+- [ ] React Without JSX
+- [ ] Reconciliation
+- [ ] Refs and the DOM
+- [ ] Render Props
+- [ ] Static Type Checking
+- [ ] Strict Mode
+- [ ] Typechecking With PropTypes
+- [ ] Uncontrolled Components
+- [ ] Web Components
 
 ## API Reference
 
-    React
-    — React.Component
-    ReactDOM
-    ReactDOMServer
-    DOM Elements
-    SyntheticEvent
-    Test Utilities
-    Shallow Renderer
-    Test Renderer
-    JS Environment Requirements
-    Glossary
+- [ ] React
+- [ ] — React.Component
+- [ ] ReactDOM
+- [ ] ReactDOMServer
+- [ ] DOM Elements
+- [ ] SyntheticEvent
+- [ ] Test Utilities
+- [ ] Shallow Renderer
+- [ ] Test Renderer
+- [ ] JS Environment Requirements
+- [ ] Glossary
