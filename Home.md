@@ -13,7 +13,7 @@ Welcome to my React-Tutorial wiki!
 - [x] 8. Lists and Keys
 - [x] 9. Forms
 - [x] 10. Lifting State Up
-- [ ] 11. Composition vs Inheritance
+- [ ] 11. [Composition vs Inheritance](https://reactjs.org/docs/composition-vs-inheritance.html)
 - [ ] 12. Thinking In React
 
 ## Advanced Guides
