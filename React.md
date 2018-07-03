@@ -1,5 +1,3 @@
-# Welcome to my React-Tutorial wiki!
-
 ## To-read of ReactJS
 
 ### Main Concepts
